@@ -1,0 +1,94 @@
+emph {
+  color: #30D0FF;
+  text-shadow: 0 0 6px #fff, 0 0 10px #0be, 0 0 20px #0be;
+}
+
+out {
+  color: #30D0FF;
+  text-shadow: 0 0 6px #fff, 0 0 10px #0be, 0 0 20px #0be;
+}
+in {
+  color: #0080B2;
+}
+
+p {
+  margin-top: 0.6rem !important;
+}
+ol {
+  margin-top: 1rem !important;
+}
+
+th, td {
+  text-align: center !important;
+}
+
+.hint {
+  background: #222;
+  line-height: 0.8em;
+  font-size: 0.8em;
+  /*width: 7vw;*/
+  position: absolute;
+  right: 5vw;
+  bottom: 7vw;
+}
+
+.hint td {
+  min-width: 2rem;
+}
+
+.hint th, .hint td {
+  padding: 0.25rem 0 !important;
+}
+.hint tr {
+  border: none;
+}
+.hint tr th {
+  border-bottom: 1px solid #333;
+}
+
+.nono {
+  background-size: contain !important;
+}
+
+.half {
+  width: 50%;
+  display: inline-block;
+  padding: 10px;
+}
+
+.third {
+  width: 33%;
+  display: inline-block;
+  padding: 10px;
+}
+
+.quarter {
+  width: 25%;
+  display: inline-block;
+  padding: 10px;
+}
+
+.fifth {
+  width: 20%;
+  display: inline-block;
+  padding: 10px;
+}
+
+.gridspace {
+  background-size: 90% !important;
+  background-position: -40% 30% !important;
+}
+
+.gridspace p {
+  font-size: 0.9rem;
+  margin-left: 24vw;
+}
+
+.gridspace h1 {
+  padding-bottom: 36px;
+}
+
+.venn {
+  background-size: contain !important;
+}
+

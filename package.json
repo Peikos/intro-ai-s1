@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@slidev/cli": "^51.0.2"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.53.1"
+  }
+}
